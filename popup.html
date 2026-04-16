@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site File Scanner</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>文件扫描器</h1>
+    </header>
+
+    <section class="controls">
+      <div style="display:flex;gap:6px;margin-bottom:6px">
+        <label><input type="checkbox" id="cat-novel-popup" checked /> 小说</label>
+        <label><input type="checkbox" id="cat-archive-popup" checked /> 压缩</label>
+        <label><input type="checkbox" id="cat-image-popup" /> 图片</label>
+      </div>
+      <input id="exts" placeholder="后缀过滤，例如: zip,txt,epub" />
+      <div class="btn-row">
+        <button id="scan">扫描当前页</button>
+        <button id="scan-mobile">模拟手机扫描新页</button>
+        <button id="download-selected">下载选中</button>
+        <button id="open-panel">打开独立面板</button>
+      </div>
+    </section>
+
+    <section id="list" class="list">
+      <div class="empty">尚未扫描</div>
+    </section>
+
+    <footer>
+      <small>针对 laowang.vip 定制 | 可修改后缀过滤</small>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site File Scanner - Panel</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>文件扫描器（独立面板）</h1>
+    </header>
+
+    <section class="controls">
+      <div style="display:flex;gap:6px;margin-bottom:6px">
+        <label><input type="checkbox" id="cat-novel" checked /> 小说</label>
+        <label><input type="checkbox" id="cat-archive" checked /> 压缩包</label>
+        <label><input type="checkbox" id="cat-image" /> 图片</label>
+      </div>
+      <input id="exts" placeholder="额外后缀，例如: txt,epub" />
+      <div class="btn-row">
+        <button id="scan">扫描当前页</button>
+        <button id="scan-mobile">模拟手机扫描新页（自动：回传并关闭）</button>
+        <button id="download-selected">下载选中</button>
+      </div>
+    </section>
+
+    <section id="list" class="list">
+      <div class="empty">尚未扫描</div>
+    </section>
+
+    <footer>
+      <small>独立面板 — 保持打开，不随页面切换关闭</small>
+    </footer>
+  </div>
+  <script src="panel.js"></script>
+</body>
+</html>

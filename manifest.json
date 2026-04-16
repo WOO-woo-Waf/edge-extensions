@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Site File Scanner",
+  "version": "0.1.0",
+  "description": "扫描当前页面特定后缀的链接，支持在模拟手机环境下打开并扫描，提供下载功能。",
+  "permissions": ["scripting", "storage", "downloads", "tabs", "activeTab", "debugger"],
+  "host_permissions": [
+    "https://laowang.vip/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://laowang.vip/*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Site File Scanner",
+    "default_popup": "popup.html"
+  }
+}
